@@ -1,0 +1,241 @@
+/* donne les règles de base de la page internet */
+body{
+	background-size: cover;
+	background-image: url("Images/breaking-bad-logo.jpg"); /* affiche l'image breaking-bad-logo.jpg en fond de la page internet */
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: green;
+}
+
+.tableau{
+	margin-left: auto;
+	margin-right: auto;
+    border: 1px  solid white;
+    font-size: 40px;
+    background-color: white;
+}
+
+.centre{
+	text-align: center;
+}
+
+.souligner{
+    border-bottom: 1px solid green;
+}
+
+h1{
+    margin-left: 40%;
+}
+
+/* Redimensionne toutes les images enfants directes de h1 */
+h1>img{
+    width: 40%;
+    height: 20%;
+}
+
+.p1{
+    display: block;
+    color: white;
+    padding: 10px;
+}
+
+.p2{
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+h2{
+    text-align: center;
+    grid-area: H2;
+    padding: 10px;
+    color: white;
+}
+
+.section_1{
+    font-size: 25px;
+}
+
+/* création de la disposition en grille dans la section_2 */
+.section_2{
+    display: grid;
+    row-gap: 20px;
+    column-gap: 20px;
+    font-size: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:"H2 H2"
+                        "P3 IM1 "
+                        " IM2 P4"
+                        "P5 IM3"
+                        "IM4  P6"
+                        "P7 IM5"
+                        "IM6 P8";
+}
+
+.p3 {
+    grid-area: P3;
+    border: 1px solid white; 
+    background-color: white;
+    padding: 50px;
+    margin-left: 20px;
+    align-self: center; 
+}
+
+.p4{
+    grid-area: P4;
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 45%;
+    padding: 100px;
+    align-self: center; 
+}
+
+.p5 {
+    grid-area: P5;
+    border: 1px solid white;
+    background-color: white;
+    padding: 50px;
+    margin-left: 20px;
+    align-self: center; 
+}
+
+.p6{
+    grid-area: P6;
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 45%;
+    padding: 100px;
+    align-self: center; 
+}
+
+.p7 {
+    grid-area: P7;
+    border: 1px solid white;
+    background-color: white;
+    padding: 50px;
+    margin-left: 20px;
+    align-self: center; 
+}
+
+.p8{
+    grid-area: P8;
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 45%;
+    padding: 100px;
+    align-self: center; 
+}
+
+.image_gus {
+    display: block;
+    grid-area: IM1;
+    width: 100%;     
+    height: auto;    
+    max-width: 300px; 
+    place-self: center;
+}
+
+.image_walter {
+    display: block;
+    grid-area: IM2;
+    width: 100%;     
+    height: auto;    
+    max-width: 300px; 
+    place-self: center;
+}
+
+.image_mike{
+    display: block;
+    grid-area: IM3;
+    width: auto;     
+    height: 100%;    
+    place-self: center;
+}
+
+.image_jesse{
+    display: block;
+    grid-area: IM4;
+    width: auto;     
+    height: 100%;    
+    max-height: 300px; 
+    place-self: center;
+}
+
+.image_saul {
+    display: block;
+    grid-area: IM5;
+    height: 100%;   
+    width: auto; 
+    max-width: 300px; 
+    place-self: center;
+}
+
+.image_walter_jr {
+    display: block;
+    grid-area: IM6;
+    width: 100%;     
+    height: auto;    
+    max-width: 300px; 
+    place-self: center;
+}
+
+.p9{
+    display: block;
+    font-size: 20px;
+    padding: 20px;
+    color: white;
+
+}
+
+.titre{
+    display: block;
+    font-size: 50px;
+    padding: 10px;
+    color: white;
+}
+
+/* ajoute une ombre au texte pour que le texte ne se confonde pas avec l'image de fond */
+.p1, .p2, .p9, h4, h5, h3, h2, .p10{
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+}
+
+.p9{
+    font-size: 25px;
+}
+
+/* permet de modifier la couleur du texte qui est un lien même une fois visité, permet aussi de supprimer le soulignement */
+a, a:visited {
+    color: yellowgreen;
+    text-decoration: none;
+}
+
+/* permet de modifier la couleur du texte qui est un lien lorsque la souris passe sur le texte */
+a:hover {
+    color: green;
+}
+
+.tableau a, .tableau a:visited {
+    color: green; 
+    text-decoration: none;
+}
+
+.tableau a:hover {
+    color: yellowgreen; 
+}
+
+.p10{
+    display: block;
+    text-align: center;
+    font-size: 20px;
+    color: white;
+}
+
+.p8 a, .p8 a:visited {
+    color: yellowgreen; 
+    text-decoration: none;
+}
+
+
+
+
+
